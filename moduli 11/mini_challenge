@@ -1,0 +1,26 @@
+import os
+import datetime
+
+current_datetime = datetime.datetime.now()
+
+print("Year: ", current_datetime.year)
+print("Month: ", current_datetime.month)
+print("Day: ", current_datetime.day)
+print("Hour: ", current_datetime.hour)
+print("Minute: ", current_datetime.minute)
+print("Second: ", current_datetime.second)
+print("Microsecond: ", current_datetime.microsecond)
+
+
+duration = datetime.timedelta(days=100)
+
+new_date = current_datetime + duration
+print(new_date)
+
+previous_date = current_datetime - duration
+print(previous_date)
+
+specific_datetime = datetime.datetime(2025, 1, 1, 14, 30, 0)
+
+with open('formatted_dates.txt', 'w') as file:
+    file.write(specific_datetime)
